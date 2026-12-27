@@ -12,8 +12,16 @@ st.markdown("""
 <style>
     .main {background-color: #f5f7fb;}
     [data-testid="stMetric"] {
-        background: white; padding: 16px 18px; border-radius: 12px;
-        border: 1px solid #e8edf5; box-shadow: 0 2px 8px rgba(20,40,80,.04);
+        background: white;
+        padding: 16px 18px;
+        border-radius: 12px;
+        border: 1px solid #e8edf5;
+        box-shadow: 0 2px 8px rgba(20,40,80,.04);
+    }
+    [data-testid="stMetric"] label,
+    [data-testid="stMetric"] div[data-testid="stMetricValue"],
+    [data-testid="stMetric"] p {
+        color: #17233c !important;
     }
     .block-container {padding-top: 1.5rem;}
     h1, h2, h3 {color: #17233c;}
